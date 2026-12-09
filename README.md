@@ -20,6 +20,8 @@ Program berjalan di terminal tanpa sensor fisik, koneksi internet, antarmuka gra
 **Nama Lengkap:** Muhamad Miftah Al-Anshori  
 **Kelas:** MKB 1B 
 
+**Video Presentasi Via IG :** https://www.instagram.com/reel/DguuMF7TtpU/?avpt=eDRiZDI1M213aW5s
+
 **Video Presentasi Via GDrive :** https://drive.google.com/file/d/1iWZvtR-W5zV0LtLQ99J_PhySLL7w22J7/view 
 
 ---

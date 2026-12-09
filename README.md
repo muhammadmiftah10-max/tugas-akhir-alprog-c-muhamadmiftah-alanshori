@@ -18,6 +18,7 @@ Program berjalan di terminal tanpa sensor fisik, koneksi internet, antarmuka gra
 # Sistem Monitoring Pada Penyiraman Tanaman Otomatis
 
 **Nama Lengkap:** Muhamad Miftah Al-Anshori  
+**NIM:** 2611910
 **Kelas:** MKB 1B 
 
 **Video Presentasi Via IG :** https://www.instagram.com/reel/DguuMF7TtpU/?avpt=eDRiZDI1M213aW5s

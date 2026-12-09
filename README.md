@@ -1,7 +1,7 @@
 # Sistem Monitoring Pada Penyiraman Tanaman Otomatis
-**Nama:** Muhammad Miftah Al Anshori  
-**NIM:** 2611910     
-**Kelas:** MKB 1B  
+**Nama:** Muhamad Miftah Al Anshori  
+**Kelas:** MKB 1B     
+**NIM:** 2611910  
 
 ## Ringkasan Masalah
 Petani yang merawat tanaman sering lupa kapan terakhir kali tiap tanaman disiram serta kesulitan menentukan tanaman mana yang paling kering dan perlu diprioritaskan untuk di siram lebih dulu. Selama ini, pencatatan jadwal siram hanya mengandalkan ingatan atau catatan tidak terstruktur, sehingga penyiraman sering terlambat atau dilakukan merata tanpa melihat kebutuhan kondisi masing-masing tanaman.

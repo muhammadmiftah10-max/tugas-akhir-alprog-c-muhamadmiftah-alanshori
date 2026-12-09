@@ -13,4 +13,4 @@
   - *Sesudah:* Menambahkan `baca_angka()` berbasis `fgets()` + `sscanf()`, `baca_teks()` untuk merapikan spasi dan `\r\n`, serta memanggil `urutkan_id_menaik()` sebelum *Binary Search*.
 
 ## Entri 3 — Tahap 3: Pengujian, Repositori GitHub, dan Video Presentasi 
-- **Pekerjaan yang dilakukan:** Menguji skenario alur normal, data kosong, pencarian ditemukan/tidak ditemukan, *Bubble Sort* dari data awal acak, serta validasi input/rentang; menghubungkan VS Code ke repositori GitHub.
+- **Pekerjaan yang dilakukan:** Menguji skenario alur normal, data kosong, pencarian ditemukan/tidak ditemukan, *Bubble Sort* dari data awal acak, serta validasi input/rentang; menghubungkan VS Code ke repositori GitHub. 

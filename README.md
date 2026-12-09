@@ -19,6 +19,7 @@ Program berjalan di terminal tanpa sensor fisik, koneksi internet, antarmuka gra
 
 **Nama Lengkap:** Muhamad Miftah Al-Anshori  
 **Kelas:** MKB 1B 
+
 **Video Presentasi Via GDrive :** https://drive.google.com/file/d/1iWZvtR-W5zV0LtLQ99J_PhySLL7w22J7/view 
 
 ---
@@ -163,4 +164,4 @@ MASUKAN ID TANAMAN YANG DICARI: 2
 * Data berada di memori selama program berjalan, belum mendukung penyimpanan ke file atau fitur edit/hapus data, dan pemanggilan Binary Search mengurutkan array secara naik berdasarkan id.
 
 ## Sumber Pustaka / Kode yang Digunakan
-* Pustaka standar bahasa C (stdio.h, stdlib.h, string.h, ctype.h), compiler gcc, materi perkuliahan Algoritma dan Pemrograman.  
+* Pustaka standar bahasa C (stdio.h, stdlib.h, string.h, ctype.h), compiler gcc, materi perkuliahan Algoritma dan Pemrograman.

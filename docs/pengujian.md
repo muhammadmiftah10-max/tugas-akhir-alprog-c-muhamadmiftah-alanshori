@@ -85,4 +85,4 @@ MASUKAN ID TANAMAN YANG DICARI: 100
 [INI HASIL] ID 100 TIDAK DI TEMUKAN (3 PENCARIAN DENGAN URUTAN NOMOR)
 ILIH MENU: 5
 MASUKAN ID TANAMAN YANG DICARI: 2
-[Ditemukan - 3 langkah] ID: 2 | Nama: DURIAN BOTAK | Lembab: 20% | Siram: 4/2 hr | MAU MATI (Skor 90)``` 
+[Ditemukan - 3 langkah] ID: 2 | Nama: DURIAN BOTAK | Lembab: 20% | Siram: 4/2 hr | MAU MATI (Skor 90)```

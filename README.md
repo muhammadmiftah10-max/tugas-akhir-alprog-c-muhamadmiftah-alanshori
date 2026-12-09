@@ -1,9 +1,10 @@
 # Sistem Monitoring Pada Penyiraman Tanaman Otomatis
 **Nama:** Muhammad Miftah Al Anshori  
-**Kelas:** 1B  
+**NIM:** 2611910     
+**Kelas:** MKB 1B  
 
 ## Ringkasan Masalah
-petani yang merawat tanaman sering lupa kapan terakhir kali tiap tanaman disiram serta kesulitan menentukan tanaman mana yang paling kering dan perlu diprioritaskan untuk di siram lebih dulu. Selama ini, pencatatan jadwal siram hanya mengandalkan ingatan atau catatan tidak terstruktur, sehingga penyiraman sering terlambat atau dilakukan merata tanpa melihat kebutuhan kondisi masing-masing tanaman.
+Petani yang merawat tanaman sering lupa kapan terakhir kali tiap tanaman disiram serta kesulitan menentukan tanaman mana yang paling kering dan perlu diprioritaskan untuk di siram lebih dulu. Selama ini, pencatatan jadwal siram hanya mengandalkan ingatan atau catatan tidak terstruktur, sehingga penyiraman sering terlambat atau dilakukan merata tanpa melihat kebutuhan kondisi masing-masing tanaman.
 
 
 ## Calon Pengguna
@@ -15,27 +16,12 @@ sistem ini membantu pengguna mencatat data tanaman, menghitung `prioritas` dan `
 ## Batasan
 Program berjalan di terminal tanpa sensor fisik, koneksi internet, antarmuka grafis (GUI), atau basis data eksternal; data disimpan di memori selama program berjalan tanpa penyimpanan file permanen maupun fitur edit/hapus data. Seluruh contoh data bersifat simulasi.
 
-# Sistem Monitoring Pada Penyiraman Tanaman Otomatis
-
-**Nama Lengkap:** Muhamad Miftah Al-Anshori  
-**NIM:** 2611910    
-**Kelas:** MKB 1B 
-
 **Video Presentasi Via IG :** https://www.instagram.com/reel/DguuMF7TtpU/?avpt=eDRiZDI1M213aW5s
 
 **Video Presentasi Via GDrive :** https://drive.google.com/file/d/1iWZvtR-W5zV0LtLQ99J_PhySLL7w22J7/view 
 
----
 
-## 1. Ringkasan Masalah, Calon Pengguna, Solusi, dan Batasan
-- **Masalah:** Pemilik tanaman yang merawat beberapa pot sekaligus sering lupa kapan terakhir menyiram dan kesulitan menentukan tanaman mana yang paling kering serta perlu diprioritaskan terlebih dahulu.
-- **Calon Pengguna:** Pemilik tanaman rumahan atau pemula yang mengelola beberapa pot tanaman dengan tingkat kelembaban minimum dan jadwal penyiraman berbeda.
-- **Solusi:** Program berbasis terminal dalam bahasa C yang menyimpan data tanaman dalam array `struct`, menghitung `skor_prioritas` dan `status` (`KRITIS`, `PERLU SIRAM`, `AMAN`), menyajikan tabel beserta rekapitulasi status dan rata-rata kelembaban, serta mengimplementasikan *sorting* dan *searching* buatan sendiri.
-- **Batasan:** Berjalan di terminal tanpa sensor fisik, koneksi internet, antarmuka grafis (GUI), atau basis data eksternal; belum menggunakan penyimpanan file permanen maupun fitur edit/hapus data. Seluruh data contoh bersifat simulasi.
-
----
-
-## 2. Daftar Fitur & Pemetaan Konsep (`src/main.c`)
+## Daftar Fitur & Pemetaan Konsep (`src/main.c`)
 | Fitur / Konsep | Lokasi Fungsi / Berkas | Keterangan |
 | :--- | :--- | :--- |
 | **Tambah Data & Validasi** | `tambah_data()`, `baca_angka()`, `baca_teks()` (`src/main.c`) | Kapasitas maksimal 25 data (`MAX_DATA`), validasi input non-angka, ID positif unik, dan rentang nilai. |

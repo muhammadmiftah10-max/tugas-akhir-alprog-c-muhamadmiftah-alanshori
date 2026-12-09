@@ -34,4 +34,4 @@ Setiap entitas tanaman disimpan dalam `struct Tanaman` pada array `Tanaman data[
 ## 4. Ringkasan Pengujian dan Kendala Pengembangan
 Program dikompilasi dan diuji mencakup alur normal tambah/tampil/rekap, kondisi data kosong, pencarian nama/ID yang ditemukan dan tidak ditemukan, pengurutan prioritas dari data awal belum terurut, serta validasi input non-angka, nilai di luar rentang, dan kapasitas penuh.
 
-Kendala utama saat pengembangan adalah potensi kesalahan pembacaan saat pengguna memasukkan huruf/karakter tak terduga atau menyisakan karakter baris baru (`\n`), yang diatasi dengan pembacaan baris per baris melalui `fgets()` dan `sscanf()`, pembersihan `\r\n` dan spasi depan, serta validasi rentang sebelum data disimpan.  
+Kendala utama saat pengembangan adalah potensi kesalahan pembacaan saat pengguna memasukkan huruf/karakter tak terduga atau menyisakan karakter baris baru (`\n`), yang diatasi dengan pembacaan baris per baris melalui `fgets()` dan `sscanf()`, pembersihan `\r\n` dan spasi depan, serta validasi rentang sebelum data disimpan. 

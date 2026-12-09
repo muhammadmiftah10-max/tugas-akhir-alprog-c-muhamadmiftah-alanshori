@@ -5,4 +5,4 @@ Saya menggunakan AI di tugas ini. Bantuan yang saya peroleh adalah penjelasan ko
 ## Interaksi Paling Berpengaruh 
 ###  — Pemahaman Kode Error 
 - **Prompt:** penjelasan bagian-bagian program penggunaan library dan array 
-- **Ringkasan Keluaran:** Memberikan uraian library yang digunakan/`#define`, `struct`, pengolahan data, *sorting*/*searching*  
+- **Ringkasan Keluaran:** Memberikan uraian library yang digunakan/`#define`, `struct`, pengolahan data, *sorting*/*searching* 

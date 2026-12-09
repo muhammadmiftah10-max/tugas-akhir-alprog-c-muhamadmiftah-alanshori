@@ -33,4 +33,4 @@
 
 ## 3. Kendala Awal dan Upaya Perbaikan
 - **Kendala:** Saat pengguna memasukkan huruf/simbol pada input angka atau menekan Enter dengan spasi/karakter baris baru (`\n`), pembacaan input konvensional berisiko salah baca atau menyisakan karakter di *buffer*, serta *Binary Search* dapat gagal jika data tidak terurut menurut `id`.
-- **Perbaikan:** Menerapkan `baca_angka()` berbasis `fgets()` + `sscanf()`, `baca_teks()` dengan pembersihan `\r\n` dan spasi depan, serta pemanggilan `urutkan_id_naik()` tepat sebelum proses pembelahan rentang pada `cari_id()`   
+- **Perbaikan:** Menerapkan `baca_angka()` berbasis `fgets()` + `sscanf()`, `baca_teks()` dengan pembersihan `\r\n` dan spasi depan, serta pemanggilan `urutkan_id_naik()` tepat sebelum proses pembelahan rentang pada `cari_id()`  

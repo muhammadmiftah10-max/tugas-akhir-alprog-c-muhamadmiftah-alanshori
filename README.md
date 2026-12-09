@@ -163,4 +163,4 @@ MASUKAN ID TANAMAN YANG DICARI: 2
 * Data berada di memori selama program berjalan, belum mendukung penyimpanan ke file atau fitur edit/hapus data, dan pemanggilan Binary Search mengurutkan array secara naik berdasarkan id.
 
 ## Sumber Pustaka / Kode yang Digunakan
-* Pustaka standar bahasa C (stdio.h, stdlib.h, string.h, ctype.h), compiler gcc, materi perkuliahan Algoritma dan Pemrograman.
+* Pustaka standar bahasa C (stdio.h, stdlib.h, string.h, ctype.h), compiler gcc, materi perkuliahan Algoritma dan Pemrograman. 

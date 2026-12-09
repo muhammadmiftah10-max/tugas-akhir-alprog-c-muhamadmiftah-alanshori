@@ -9,4 +9,4 @@ Berdasarkan pengamatan dan obrolan singkat dengan abang saya sebagai petani pera
 ## 3. Solusi, Manfaat, dan Batasan
 sistem ini membantu pengguna mencatat data tanaman, menghitung `prioritas` dan `status`, menampilkan tabel absensi jumlah per status serta rata-rata kelembaban, mengurutkan tanaman berdasarkan prioritas, dan mencari tanaman berdasarkan nama maupun `id`.
 
-**Batasan:** Program berjalan di terminal tanpa sensor fisik, koneksi internet, antarmuka grafis (GUI), atau basis data eksternal; data disimpan di memori selama program berjalan tanpa penyimpanan file permanen maupun fitur edit/hapus data. Seluruh contoh data bersifat simulasi.
+**Batasan:** Program berjalan di terminal tanpa sensor fisik, koneksi internet, antarmuka grafis (GUI), atau basis data eksternal; data disimpan di memori selama program berjalan tanpa penyimpanan file permanen maupun fitur edit/hapus data. Seluruh contoh data bersifat simulasi..
